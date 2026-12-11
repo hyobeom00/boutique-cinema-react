@@ -3,7 +3,7 @@
 영화 예매, 상영관 안내, 고객센터(공지사항·1:1 문의), 마이페이지, 관리자 운영 기능을 제공하는 **Boutique Cinema** 팀 프로젝트의 **React SPA 프론트엔드**입니다.
 
 - **개발 기간**: 2024.08 ~ 2024.11 (5인 팀 프로젝트)
-- **Backend 저장소**: [boutique-cinema-springboot](https://github.com/jjanggu1234/boutique-cinema-springboot)
+- **Backend 저장소**: [boutique-cinema-springboot](https://github.com/hyobeom00/boutique-cinema-springboot)
 - **원본 팀 저장소**: [Boutique-Cinema/boutique-cinema-react](https://github.com/Boutique-Cinema/boutique-cinema-react)
 
 ---
@@ -60,7 +60,7 @@ src/
 
 ---
 
-## 👨‍💻 본인 담당 및 프론트엔드 구현 상세 (이효범 / `jjanggu1234`, 31 commits)
+## 👨‍💻 본인 담당 및 프론트엔드 구현 상세 (이효범 / `hyobeom00`, 31 commits)
 
 - **메인 페이지 데이터 정렬 및 중복 영화 필터링 (`MainPage.jsx`, `#50`)**
   - 영화 목록·예매 목록 API를 연동해 **인기순(취소되지 않은 예매 건수 집계)**과 **최신순(`movieStartDate` 개봉일 역순)** 섹션 구현
